@@ -10,7 +10,7 @@ Development Lifecycle with agent-based operations on AWS.
 ## What is OMA?
 
 `oh-my-aidlcops` (OMA) is the sibling project of
-[oh-my-claudecode](https://github.com/Atom-oh/oh-my-claudecode) (OMC). Where OMC
+[oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) (OMC). Where OMC
 orchestrates generic Claude Code workflows, OMA specializes in the **AIDLC
 loop**: Inception → Construction → Operations.
 
@@ -131,7 +131,7 @@ OMA stands on top of existing AWS and community work rather than reinventing.
 | [awslabs/mcp](https://github.com/awslabs/mcp) | Apache-2.0 | 11 hosted MCP servers referenced via `uvx` stdio. |
 | [aws-samples/sample-apex-skills](https://github.com/aws-samples/sample-apex-skills) | MIT-0 | Workflow 5-checkpoint template pattern. |
 | [Atom-oh/oh-my-cloud-skills](https://github.com/Atom-oh/oh-my-cloud-skills) | MIT | Eval script patterns, Kiro conversion reference. |
-| [oh-my-claudecode](https://github.com/Atom-oh/oh-my-claudecode) | — | Tier-0 orchestration and `.omc/` state inheritance. |
+| [oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) | — | Tier-0 orchestration and `.omc/` state inheritance. |
 
 Full attribution in [NOTICE](./NOTICE).
 
