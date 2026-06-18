@@ -1,12 +1,15 @@
 ---
+created: 2026-04-22
 name: containerization
 description: "Containerize legacy applications with production-grade defaults — multi-stage Dockerfile, docker buildx multi-arch (amd64/arm64), Trivy/grype security scanning, Health Check, non-root user, minimal base (distroless/alpine), ECR push automation, and ECS/EKS manifest templates. Use after to-be-architecture is approved and risk-discovery PASSes."
 argument-hint: "[app-path, target-orchestrator (ecs|eks), base-image-hint (alpine|distroless|ubi)]"
 user-invocable: true
 model: claude-sonnet-4-6
 allowed-tools: "Read,Write,Edit,Bash,Grep,Glob,mcp__ecs,mcp__eks,mcp__aws-documentation,mcp__aws-iac"
+last_update:
+  date: 2026-06-03
+reading_time: 6
 ---
-
 ## 언제 사용하나요
 
 - `to-be-architecture.md` 가 ECS Fargate 또는 EKS 를 compute 로 지정했을 때

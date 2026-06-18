@@ -1,3 +1,9 @@
+---
+created: 2026-04-22
+last_update:
+  date: 2026-04-30
+reading_time: 2
+---
 # oh-my-aidlcops Documentation
 
 This directory contains the Docusaurus-based documentation site for oh-my-aidlcops (OMA).

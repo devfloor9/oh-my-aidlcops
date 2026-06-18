@@ -1,12 +1,15 @@
 ---
+created: 2026-04-22
 name: aidlc-full-loop
 description: AIDLC 전체 루프(Inception→Construction→Operations) 오케스트레이션을 5-checkpoint 구조로 검증하며, 각 위상 전환 지점에 휴먼 승인 게이트를 준수하는지 확인한다.
 plugin: aidlc-inception, aidlc-construction, agenticops
 tier_0_command: /oma:autopilot
 difficulty: advanced
 estimated_duration: 45 minutes
+last_update:
+  date: 2026-05-01
+reading_time: 11
 ---
-
 # AIDLC Full Loop 시나리오
 
 ## 목적

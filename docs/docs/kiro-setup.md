@@ -1,9 +1,12 @@
 ---
+created: 2026-04-22
 title: Kiro Setup
 description: Kiro 에이전트 하네스에 OMA를 설치하는 경로. install-kiro.sh의 심링크 구조, kiro.meta.yaml 사이드카, Claude Code와의 상태 공유 방식을 다룹니다.
 sidebar_position: 5
+last_update:
+  date: 2026-06-04
+reading_time: 17
 ---
-
 본 문서는 Kiro 하네스에서 `oh-my-aidlcops`(OMA)를 설치·구성하는 방법을 설명합니다. OMA는 Claude Code와 Kiro를 동일한 스킬·상태 기반으로 지원하며, 두 하네스는 프로젝트 루트의 `.omao/` 디렉터리를 공유합니다.
 
 ## Kiro 하네스란

@@ -1,9 +1,12 @@
 ---
+created: 2026-04-22
 title: Tier-0 Workflows
 description: OMA의 9개 Tier-0 커맨드 심화 레퍼런스. 각 워크플로우의 목적·호출 예시·체크포인트 구조·필수 MCP 의존성과 사용 시나리오를 정리합니다.
 sidebar_position: 6
+last_update:
+  date: 2026-06-04
+reading_time: 19
 ---
-
 본 문서는 OMA가 제공하는 **9개 Tier-0 커맨드**의 심화 레퍼런스입니다. Tier-0는 "한 번 호출하면 체크포인트에서만 승인을 받고 자율 실행하는" 고레버리지 워크플로우를 의미하며, OMA의 핵심 가치가 집약된 진입점입니다.
 
 ## Tier-0 설계 원칙

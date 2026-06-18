@@ -1,10 +1,13 @@
 ---
+created: 2026-04-22
 title: oh-my-aidlcops
 description: AIDLC 전체 수명주기를 에이전트 기반 운영으로 자동화하는 플러그인 마켓플레이스. 플랫폼 엔지니어와 Claude Code·Kiro 사용자를 위한 드롭인 확장 세트입니다.
 sidebar_position: 1
 slug: /intro
+last_update:
+  date: 2026-06-04
+reading_time: 17
 ---
-
 `oh-my-aidlcops`(OMA)는 AIDLC(AI-Driven Development Lifecycle)의 전 단계(Inception → Construction → Operations)를 에이전트 기반 운영 자동화로 연결하는 **플러그인 마켓플레이스**입니다. OMA는 [oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode)(OMC)의 형제 프로젝트이며, 범용 Claude Code 오케스트레이션 철학을 AIDLC 전용 도메인으로 확장합니다. 핵심 명제는 단순합니다 — **AIDLC는 운영이 에이전트로 자동화되었을 때 비로소 완성됩니다.**
 
 ## 한 문단 요약

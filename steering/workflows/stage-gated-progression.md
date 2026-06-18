@@ -1,9 +1,12 @@
 ---
+created: 2026-04-22
 name: stage-gated-progression
 description: "Strict stage-boundary enforcement workflow (Inception → Construction → Operations) with anti-skip rules, mandatory quality gates, and verbatim audit logging."
 execution_context: self
+last_update:
+  date: 2026-05-01
+reading_time: 22
 ---
-
 # Stage-Gated Progression Workflow
 
 > **Part of:** [OMA Hub](../oma-hub.md)

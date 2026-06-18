@@ -1,9 +1,12 @@
 ---
+created: 2026-04-22
 name: oma
 description: oh-my-aidlcops (OMA) 중앙 라우팅 허브. 사용자 의도를 Tier-0 슬래시 명령 또는 플러그인 스킬로 연결하는 진입점. AIDLC(Inception→Construction→Operations) 전 수명주기와 AgenticOps 자동화를 포괄한다.
 inclusion: manual
+last_update:
+  date: 2026-06-02
+reading_time: 15
 ---
-
 # OMA — oh-my-aidlcops Steering Hub
 
 OMA는 AIDLC(AI-Driven Development Lifecycle)와 AgenticOps를 결합한 플러그인 마켓플레이스입니다.

@@ -1,4 +1,5 @@
 ---
+created: 2026-04-22
 name: cost-governance
 description: AWS Pricing과 Cost Explorer를 MCP로 조회하여 agent별 비용 귀속을 집계하고 예산 alert을 발행하며, 사용 패턴이 정당하면 Opus → Sonnet → Haiku 모델 다운그레이드를 권고한다. 월간 예산 ceiling을 초과할 것으로 예상되는 배포는 veto하여 autopilot-deploy의 pre-flight gate로 작동한다.
 argument-hint: "[agent or deployment target]"
@@ -6,8 +7,10 @@ user-invocable: true
 model: claude-sonnet-4-6
 allowed-tools: "Read,Grep,Bash,mcp__cloudwatch,mcp__prometheus"
 license: Apache-2.0
+last_update:
+  date: 2026-06-03
+reading_time: 8
 ---
-
 ## When to Use
 
 - 매일 00:00 UTC cron — 전일 agent별 비용 집계 및 월간 누적 대비 burn rate 확인.

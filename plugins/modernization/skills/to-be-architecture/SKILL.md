@@ -1,12 +1,15 @@
 ---
+created: 2026-04-22
 name: to-be-architecture
 description: "Design the target AWS architecture — ECS Fargate / EKS / Serverless choice, VPC topology with public-private-isolated subnets, managed database selection (RDS/Aurora/DynamoDB), IAM boundaries, and observability baseline (CloudWatch, X-Ray, Langfuse). Produces to-be-architecture.md with Mermaid diagram and compliance matrix. Use after modernization-strategy is approved."
 argument-hint: "[strategy-decision-path, target-compute (ecs|eks|serverless)]"
 user-invocable: true
 model: claude-opus-4-7
 allowed-tools: "Read,Write,Edit,Grep,Glob,Bash,WebFetch,mcp__aws-documentation,mcp__aws-iac,mcp__aws-pricing,mcp__ecs,mcp__eks"
+last_update:
+  date: 2026-05-02
+reading_time: 10
 ---
-
 ## 언제 사용하나요
 
 - `strategy-decision.md` 가 존재하고 `decided_pattern` 이 Rehost/Replatform/Refactor 중 하나일 때

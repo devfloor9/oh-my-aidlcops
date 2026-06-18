@@ -1,4 +1,5 @@
 ---
+created: 2026-04-22
 name: continuous-eval
 description: Ragas 기반 품질·안전 평가를 매 배포 직후와 매 1시간 cron으로 실행하여 faithfulness, answer relevance, context precision, toxicity, PII leakage 지표를 측정한다. Golden dataset 관리와 regression gate(baseline 대비 5%p 하락 시 차단)를 수행하며 autopilot-deploy의 canary gate에 사용된다.
 argument-hint: "[target:version, e.g. rag-qa-agent:v2.3.1]"
@@ -6,8 +7,10 @@ user-invocable: true
 model: claude-sonnet-4-6
 allowed-tools: "Read,Grep,Bash,mcp__cloudwatch,mcp__prometheus"
 license: Apache-2.0
+last_update:
+  date: 2026-06-03
+reading_time: 8
 ---
-
 ## When to Use
 
 - `autopilot-deploy`의 canary-10/canary-50 단계 gate 평가

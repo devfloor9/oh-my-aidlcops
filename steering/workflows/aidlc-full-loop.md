@@ -1,8 +1,11 @@
 ---
+created: 2026-04-22
 name: aidlc-full-loop
 description: AIDLC 전체 루프(Inception→Construction→Operations) 오케스트레이션 워크플로우. 5-checkpoint(Gather Context, Pre-flight, Plan, Execute, Validate)로 구성되며, 각 위상 전환 지점에 휴먼 승인 게이트를 둔다.
+last_update:
+  date: 2026-05-01
+reading_time: 11
 ---
-
 # AIDLC Full Loop Workflow
 
 > **Part of:** [OMA Hub](../oma-hub.md)

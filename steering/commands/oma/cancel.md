@@ -1,6 +1,10 @@
 ---
+created: 2026-04-22
 name: oma:cancel
 description: 현재 활성 Tier-0 모드(autopilot, aidlc-loop, agenticops, self-improving, platform-bootstrap 등)를 안전하게 종료한다. `.omao/state/active-mode`를 읽어 해당 모드의 정리 루틴을 호출한 뒤 상태를 비운다.
+last_update:
+  date: 2026-04-22
+reading_time: 3
 ---
 <objective>
 실행 중인 OMA Tier-0 모드를 깔끔하게 중단하고 `.omao/state/active-mode` 및 관련 세션 상태를 정리한다. 진행 중인 체크포인트 대기, 병렬 에이전트 lease, 세션 heartbeat를 모두 종료한다.
