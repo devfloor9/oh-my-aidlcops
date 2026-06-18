@@ -1,4 +1,5 @@
 ---
+created: 2026-06-15
 name: anomaly-detection
 description: CloudWatch 메트릭과 Prometheus 시계열 데이터에서 통계적 이상 징후를 자동 탐지하여 incident-response의 입력 소스로 제공한다. 베이스라인 학습(7일 이동 평균 + 3σ), 다변량 상관 분석, 계절성 보정을 수행하며 탐지된 anomaly를 severity 분류하여 알람을 생성한다.
 argument-hint: "[target-metric or agent-name]"
@@ -8,8 +9,10 @@ allowed-tools: "Read,Grep,Bash,mcp__cloudwatch,mcp__prometheus"
 ontology:
   produces: [Incident]
   references: [Deployment, Agent]
+last_update:
+  date: 2026-06-15
+reading_time: 8
 ---
-
 ## When to Use
 
 - Sub-Phase 2 (Observe)에서 프로덕션 메트릭의 이상 패턴을 사전 탐지할 때

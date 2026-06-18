@@ -1,3 +1,9 @@
+---
+created: 2026-04-22
+last_update:
+  date: 2026-06-16
+reading_time: 24
+---
 # sample-oh-my-aidlcops
 
 **AIDLC를 신뢰할 수 있게 만듭니다.** OMA는 [AIDLC 방법론](https://devfloor9.github.io/engineering-playbook/docs/aidlc/methodology)의

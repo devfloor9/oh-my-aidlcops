@@ -1,12 +1,15 @@
 ---
+created: 2026-04-22
 name: structured-intake
 description: AIDLC Inception 시작 시 자유 형식 발화 대신 구조화된 템플릿으로 프로젝트 정보를 수집한다. project-info 템플릿과 requirements 템플릿을 순차 생성하여 후속 workspace-detection·requirements-analysis·user-stories skill이 소비할 단일 진실원을 제공한다.
 argument-hint: "[project slug — e.g., rag-qa, inference-gateway]"
 user-invocable: true
 model: claude-sonnet-4-6
 allowed-tools: "Read,Write,Bash"
+last_update:
+  date: 2026-05-02
+reading_time: 6
 ---
-
 ## 언제 사용하나요
 
 다음 상황에서 본 skill을 실행합니다.

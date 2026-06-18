@@ -1,3 +1,9 @@
+---
+created: 2026-05-01
+last_update:
+  date: 2026-06-16
+reading_time: 35
+---
 # References
 
 Every external spec, upstream repo, framework, or authoritative

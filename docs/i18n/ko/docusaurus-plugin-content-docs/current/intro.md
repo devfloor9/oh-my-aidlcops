@@ -1,10 +1,13 @@
 ---
+created: 2026-04-22
 title: Introduction — oh-my-aidlcops
 description: AIDLC 방법론의 신뢰성 2축(온톨로지=정확성, 하네스=안전성)을 설치 가능한 플러그인으로 구현한 마켓플레이스. 프로젝트 목적, 신뢰성 2축, 플러그인 카탈로그, Tier-0 워크플로우를 한 페이지에서 파악합니다.
 sidebar_position: 1
 slug: /intro
+last_update:
+  date: 2026-06-04
+reading_time: 21
 ---
-
 # oh-my-aidlcops (OMA)
 
 > **"AIDLC 는 신뢰할 수 있을 때 비로소 에이전트에게 맡길 수 있다. 온톨로지가 정확성을, 하네스가 안전성을 보장한다."**

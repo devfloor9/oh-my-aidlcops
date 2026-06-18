@@ -1,9 +1,12 @@
 ---
+created: 2026-04-30
 id: support-policy
 title: Support Policy (Tech Preview)
 sidebar_position: 50
+last_update:
+  date: 2026-06-04
+reading_time: 3
 ---
-
 # Support Policy — Tech Preview
 
 OMA `v0.4.0-preview.1` 은 **Tech Preview** 릴리스입니다. 프로덕션 SLA 를 제공하지

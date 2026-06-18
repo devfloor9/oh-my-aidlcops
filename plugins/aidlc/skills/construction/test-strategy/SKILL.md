@@ -1,12 +1,15 @@
 ---
+created: 2026-04-22
 name: test-strategy
 description: Agentic 시스템을 위한 TDD 전략을 수립한다. LLM 클라이언트 mock(VCR-style), golden dataset 기반 eval(최소 5건), hypothesis 기반 property-based test로 비결정성을 제어한다. `.omao/plans/construction/test-plan.md`를 산출하며 code-generation과 병렬 실행 가능하다.
 argument-hint: "[component or unit name]"
 user-invocable: true
 model: claude-opus-4-7
 allowed-tools: "Read,Write,Edit,Grep,Glob,Bash"
+last_update:
+  date: 2026-05-01
+reading_time: 9
 ---
-
 ## 언제 사용하나요
 
 다음 상황에서 본 skill을 실행합니다.

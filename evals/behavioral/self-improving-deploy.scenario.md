@@ -1,12 +1,15 @@
 ---
+created: 2026-04-22
 name: self-improving-deploy
 description: Langfuse trace 기반 regression 식별부터 프롬프트 diff 제안, Ragas 평가, 드래프트 PR 생성, 휴먼 리뷰, 카나리 배포까지 5-checkpoint로 실행한다.
 plugin: agenticops
 tier_0_command: /oma:self-improving
 difficulty: intermediate
 estimated_duration: 30 minutes
+last_update:
+  date: 2026-04-30
+reading_time: 14
 ---
-
 # Self-Improving Deploy 시나리오
 
 ## 목적

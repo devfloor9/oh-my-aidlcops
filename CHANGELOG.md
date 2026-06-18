@@ -1,3 +1,9 @@
+---
+created: 2026-04-30
+last_update:
+  date: 2026-06-16
+reading_time: 49
+---
 # Changelog
 
 All notable changes to this project are documented in this file.

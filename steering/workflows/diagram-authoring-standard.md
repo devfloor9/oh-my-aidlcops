@@ -1,9 +1,12 @@
 ---
+created: 2026-06-02
 name: diagram-authoring-standard
 description: Mandatory diagram tooling standard for every OMA artifact. Picks the right tool per diagram intent (flow/sequence, infrastructure architecture, concept sketch) and bans parse-fragile inline syntax that silently fails to render.
 inclusion: manual
+last_update:
+  date: 2026-06-02
+reading_time: 10
 ---
-
 # Diagram Authoring Standard (ABSOLUTE)
 
 This standard is **load-bearing**. A diagram that fails to render is worse

@@ -1,9 +1,12 @@
 ---
+created: 2026-06-15
 title: Architecture
 description: Engineer reference that maps how OMA installs onto the user's machine and how plugins, hooks, and `.omao/` interlock when a Claude Code or Kiro session starts. Includes a single-edit-point map so you can locate which file to change for a given behavior.
 sidebar_position: 4
+last_update:
+  date: 2026-06-15
+reading_time: 44
 ---
-
 # Architecture — OMA's Two-Layer Model
 
 This page consolidates **how `oh-my-aidlcops` lays itself out on the user's machine** and **what happens when a Claude Code or Kiro session starts**. The goal is that an engineer can answer "which file do I edit to change behavior X" in one read.

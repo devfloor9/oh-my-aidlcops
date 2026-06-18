@@ -1,9 +1,12 @@
 ---
+created: 2026-04-22
 title: Keyword Triggers
 description: 사용자 자연어 입력에서 키워드를 감지해 적절한 /oma:* 커맨드를 자동 제안하는 훅 시스템. 매핑 테이블, 동작 원리, 커스텀 트리거 추가 방법을 설명합니다.
 sidebar_position: 7
+last_update:
+  date: 2026-06-04
+reading_time: 8
 ---
-
 본 문서는 OMA의 **Keyword Trigger 시스템**을 설명합니다. 이 시스템은 사용자가 `/oma:*` 커맨드를 직접 기억하지 않고도 자연어 입력으로 적절한 Tier-0 워크플로우에 진입하도록 돕습니다.
 
 ## 개요

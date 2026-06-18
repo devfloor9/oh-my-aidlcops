@@ -1,8 +1,11 @@
 ---
+created: 2026-05-01
 sidebar_position: 60
 title: Release pipeline
+last_update:
+  date: 2026-05-01
+reading_time: 5
 ---
-
 # Release pipeline
 
 How a new tag ends up on https://aws-samples.github.io/sample-oh-my-aidlcops/releases.

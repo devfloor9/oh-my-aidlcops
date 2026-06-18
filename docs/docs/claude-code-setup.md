@@ -1,9 +1,12 @@
 ---
+created: 2026-04-22
 title: Claude Code Setup
 description: Two installation paths for OMA in Claude Code environments (native marketplace and manual), settings.json MCP merge mechanics, hook registration details, and common troubleshooting.
 sidebar_position: 4
+last_update:
+  date: 2026-06-04
+reading_time: 15
 ---
-
 This document explains two paths to install and configure `oh-my-aidlcops` (OMA) in the Claude Code CLI environment. The native marketplace path is recommended; manual installation is used when the native path is unavailable due to offline environments, enterprise policies, or other constraints.
 
 ## Prerequisites

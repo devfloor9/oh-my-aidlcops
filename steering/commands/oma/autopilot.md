@@ -1,6 +1,10 @@
 ---
+created: 2026-04-22
 name: oma:autopilot
 description: AIDLC 전체 루프(Inception→Construction→Operations)를 단일 명령으로 자율 실행. 위상 전환 체크포인트에서만 사용자 승인을 받고, 나머지는 에이전트가 주도한다. 신규 프로젝트나 대규모 리아키텍처에 적합.
+last_update:
+  date: 2026-05-01
+reading_time: 3
 ---
 <objective>
 AIDLC 3단계(Inception, Construction, Operations)를 순차적으로 자동 실행해 요구사항 정리부터 운영 자동화 활성화까지 일관 수행한다. 각 위상 종료 시점에만 휴먼 체크포인트를 두어 에이전트가 다음 단계로 넘어가기 전 사용자 승인을 획득한다.

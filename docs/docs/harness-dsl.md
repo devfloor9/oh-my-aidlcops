@@ -1,9 +1,12 @@
 ---
+created: 2026-04-30
 id: harness-dsl
 title: Harness DSL
 sidebar_position: 8
+last_update:
+  date: 2026-06-16
+reading_time: 5
 ---
-
 # Harness DSL — one source of truth per plugin
 
 Every OMA plugin describes its runtime surface in a single YAML file:

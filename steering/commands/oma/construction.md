@@ -1,6 +1,10 @@
 ---
+created: 2026-04-22
 name: oma:construction
 description: AIDLC Phase 2(Construction)만 단독 실행한다. Inception 산출물을 입력으로 받아 컴포넌트 설계, 코드 생성, agentic TDD 테스트, PR 초안까지 수행한다. Inception 산출물이 선행 존재해야 한다.
+last_update:
+  date: 2026-05-01
+reading_time: 3
 ---
 <objective>
 aidlc 플러그인 construction 스킬을 순서대로 실행해 컴포넌트 설계, 코드 스캐폴딩, 테스트, PR 초안을 생산한다. 기존에 정의된 스펙·유저스토리·workflow plan을 그대로 소비하며 구현 일관성을 유지한다.

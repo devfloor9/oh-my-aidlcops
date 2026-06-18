@@ -1,4 +1,5 @@
 ---
+created: 2026-04-22
 name: incident-response
 description: CloudWatch/Prometheus 알람을 수신하여 severity 분류, runbook 조회, hypothesis 생성, 진단 MCP 쿼리, 사람 승인 기반 remediation 수행까지 자동화한다. SEV1은 즉시 on-call 호출, SEV2/3은 agent가 drafted response를 준비한 뒤 사람 승인 후 실행한다.
 argument-hint: "[alarm-id or incident context]"
@@ -8,8 +9,10 @@ allowed-tools: "Read,Grep,Bash,mcp__cloudwatch,mcp__prometheus"
 ontology:
   produces: [Incident]
   references: [Deployment]
+last_update:
+  date: 2026-04-30
+reading_time: 8
 ---
-
 ## When to Use
 
 - CloudWatch Alarm 또는 Prometheus AlertManager가 임계 초과 알람을 발송했을 때

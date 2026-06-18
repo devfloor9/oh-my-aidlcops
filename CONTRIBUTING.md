@@ -1,3 +1,9 @@
+---
+created: 2026-04-30
+last_update:
+  date: 2026-05-01
+reading_time: 12
+---
 # Contributing Guidelines
 
 Thank you for your interest in contributing to this project. Whether it is

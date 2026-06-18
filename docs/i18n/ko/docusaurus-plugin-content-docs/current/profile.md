@@ -1,9 +1,12 @@
 ---
+created: 2026-04-30
 id: profile
 title: Profile (.omao/profile.yaml)
 sidebar_position: 9
+last_update:
+  date: 2026-06-04
+reading_time: 3
 ---
-
 # Profile — `.omao/profile.yaml`
 
 프로젝트당 한 개, `oma setup` 이 생성합니다. 이후 모든 hook, skill, 검증 도구가

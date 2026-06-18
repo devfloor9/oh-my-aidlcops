@@ -1,12 +1,15 @@
 ---
+created: 2026-04-22
 name: cutover-planning
 description: "Plan production traffic cutover — Blue/Green, Canary (1%→10%→50%→100%), DNS-based strategies on ALB/Route53. Defines explicit rollback triggers (SLO violation, error rate, p99 latency), data synchronization via DMS zero-downtime migration, and post-cutover validation checklist. Use when containerization is done and production traffic needs to move from legacy to new environment."
 argument-hint: "[strategy (canary|blue-green|rolling), sync-tool (dms|native-replication|dual-write)]"
 user-invocable: true
 model: claude-opus-4-7
 allowed-tools: "Read,Write,Edit,Bash,Grep,Glob,mcp__ecs,mcp__eks,mcp__aws-documentation,mcp__aws-iac,mcp__aws-pricing"
+last_update:
+  date: 2026-05-02
+reading_time: 10
 ---
-
 ## 언제 사용하나요
 
 - `containerization-report.md` 가 존재하고 이미지가 ECR 에 푸시되어 ECS/EKS 에 배포 가능한 상태일 때

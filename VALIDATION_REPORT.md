@@ -1,3 +1,9 @@
+---
+created: 2026-04-22
+last_update:
+  date: 2026-05-02
+reading_time: 4
+---
 # Strict JSON Schema Validation Report
 
 **Date:** 2026-04-21  

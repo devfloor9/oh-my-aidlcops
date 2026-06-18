@@ -1,9 +1,12 @@
 ---
+created: 2026-04-30
 id: easy-button
 title: Easy Button — 3-command install
 sidebar_position: 1.5
+last_update:
+  date: 2026-06-04
+reading_time: 5
 ---
-
 # Easy Button — 3-command install
 
 :::caution Tech Preview

@@ -1,4 +1,5 @@
 ---
+created: 2026-06-15
 name: slo-management
 description: SLI 메트릭을 자동 수집하여 SLO 대비 추적하고, Error Budget 소진율에 따라 배포 게이트를 제어한다. 번다운 차트 생성, 예측 기반 SLO 위반 사전 경고, Error Budget 정책(freeze/slow-down/normal) 자동 적용을 수행하며 continuous-eval의 품질 게이트를 보완한다.
 argument-hint: "[service-name or slo-name]"
@@ -7,8 +8,10 @@ model: claude-sonnet-4-6
 allowed-tools: "Read,Grep,Bash,mcp__cloudwatch,mcp__prometheus"
 ontology:
   references: [Deployment, Budget, Incident]
+last_update:
+  date: 2026-06-15
+reading_time: 6
 ---
-
 ## When to Use
 
 - Sub-Phase 3 (Evaluate) 강화 — `continuous-eval`의 품질 게이트에 SLO 기반 판단 추가

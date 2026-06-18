@@ -1,12 +1,15 @@
 ---
+created: 2026-04-22
 name: vllm-serving-setup
 description: "Design, deploy, and tune vLLM v0.18.2 inference serving on EKS with PagedAttention v2, Multi-LoRA, FP8 KV Cache, Chunked Prefill, and Continuous Batching. Produces Helm values.yaml, PodMonitor, HPA, and kubectl validation steps for production agentic workloads."
 argument-hint: "[model name, target QPS/latency, GPU budget]"
 user-invocable: true
 model: claude-sonnet-4-6
 allowed-tools: "Read,Write,Edit,Bash,Grep,Glob,mcp__eks,mcp__aws-documentation,mcp__aws-pricing,mcp__cloudwatch,mcp__prometheus"
+last_update:
+  date: 2026-05-01
+reading_time: 5
 ---
-
 ## When to Use
 
 - 특정 모델(예: Llama 3.3 70B, Qwen3 32B, DeepSeek-V3)을 vLLM 으로 EKS 에 배포할 때

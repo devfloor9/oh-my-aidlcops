@@ -1,8 +1,11 @@
 ---
+created: 2026-04-22
 name: self-improving-deploy
 description: Langfuse trace와 운영 시그널 기반 피드백 루프 배포 워크플로우. regression candidate 식별부터 프롬프트·스킬 diff 제안, Ragas 평가, 드래프트 PR, 승인 후 카나리 배포까지 5-checkpoint로 실행한다.
+last_update:
+  date: 2026-04-22
+reading_time: 9
 ---
-
 # Self-Improving Deploy Workflow
 
 > **Part of:** [OMA Hub](../oma-hub.md)

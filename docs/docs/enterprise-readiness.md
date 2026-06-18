@@ -1,8 +1,11 @@
 ---
+created: 2026-05-01
 sidebar_position: 40
 title: Enterprise readiness
+last_update:
+  date: 2026-06-16
+reading_time: 9
 ---
-
 # Enterprise readiness
 
 :::tip Aggregate status

@@ -1,12 +1,15 @@
 ---
+created: 2026-04-22
 name: quality-gates
 description: AIDLC 각 phase 종료 시점에 필수 gate 체크리스트를 강제한다. Inception gate는 요구사항·사용자 스토리·워크플로우 계획 서명을, Construction gate는 설계·코드·테스트 전수 통과와 risk-discovery PASS를, Operations gate는 continuous-eval 24시간 green과 cost-governance budget OK를 요구한다. 미통과 시 `.omao/state/gates/<phase>.json`에 blocked 상태를 기록하고 다음 phase 진입을 차단한다.
 argument-hint: "[phase: inception|construction|operations]"
 user-invocable: true
 model: claude-sonnet-4-6
 allowed-tools: "Read,Write,Bash,Grep"
+last_update:
+  date: 2026-05-02
+reading_time: 7
 ---
-
 ## 언제 사용하나요
 
 다음 상황에서 본 skill을 실행합니다.

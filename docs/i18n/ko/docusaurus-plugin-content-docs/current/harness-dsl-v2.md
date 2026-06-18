@@ -1,8 +1,11 @@
 ---
+created: 2026-05-01
 sidebar_position: 30
 title: Harness DSL v2
+last_update:
+  date: 2026-06-04
+reading_time: 5
 ---
-
 # Harness DSL v2
 
 OMA's harness DSL bumped from `version: 1` to `version: 2` in release

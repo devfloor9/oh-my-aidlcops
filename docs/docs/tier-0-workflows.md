@@ -1,9 +1,12 @@
 ---
+created: 2026-04-22
 title: Tier-0 Workflows
 description: Deep reference for OMA's 9 Tier-0 commands. Purpose, invocation examples, checkpoint structure, required MCP dependencies, and use cases for each workflow.
 sidebar_position: 6
+last_update:
+  date: 2026-06-04
+reading_time: 19
 ---
-
 This document is a deep reference for the **9 Tier-0 commands** that OMA provides. Tier-0 means "invoke once, run autonomously with approval only at checkpoints"—high-leverage workflows where OMA's core value concentrates.
 
 ## Tier-0 Design Principles

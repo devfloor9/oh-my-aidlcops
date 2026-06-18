@@ -1,12 +1,15 @@
 ---
+created: 2026-04-22
 name: gpu-resource-management
 description: "Design GPU orchestration on EKS using Karpenter v1.2+ NodePools, KEDA scale-to-zero, and DRA 1.35 GA for multi-instance GPU (MIG) partitioning. Right-size NodePool for p5/g6e/trn2 instance mix, spot/on-demand split, consolidation, and topology-aware scheduling."
 argument-hint: "[workload profile — training/inference, GPU mix, QPS pattern]"
 user-invocable: true
 model: claude-sonnet-4-6
 allowed-tools: "Read,Write,Edit,Bash,Grep,Glob,mcp__eks,mcp__aws-pricing,mcp__aws-documentation,mcp__prometheus"
+last_update:
+  date: 2026-05-01
+reading_time: 5
 ---
-
 ## When to Use
 
 - GPU NodePool 설계 및 Karpenter v1.2+ consolidation 정책 조정이 필요할 때

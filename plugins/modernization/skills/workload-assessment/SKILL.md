@@ -1,12 +1,15 @@
 ---
+created: 2026-04-22
 name: workload-assessment
 description: "Assess legacy workloads before modernization — application dependency graph, database schema, traffic patterns, RTO/RPO, compliance constraints (ISMS-P/PCI-DSS), technical debt scoring, and Five Lenses readiness. Use when starting brownfield migration to AWS and need a data-driven baseline before selecting a 6R pattern."
 argument-hint: "[workload-slug, source-type (monolith|microservices|legacy-db), target-region]"
 user-invocable: true
 model: claude-opus-4-7
 allowed-tools: "Read,Grep,Glob,Bash,WebFetch,mcp__aws-documentation,mcp__aws-pricing"
+last_update:
+  date: 2026-05-02
+reading_time: 7
 ---
-
 ## 언제 사용하나요
 
 - 신규 현대화 프로젝트의 **첫 번째 skill** 로, 대상 시스템의 As-Is 현황을 정량화할 때

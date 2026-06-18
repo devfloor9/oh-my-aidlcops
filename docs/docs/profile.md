@@ -1,9 +1,12 @@
 ---
+created: 2026-04-30
 id: profile
 title: Profile (.omao/profile.yaml)
 sidebar_position: 9
+last_update:
+  date: 2026-06-04
+reading_time: 4
 ---
-
 # Profile — `.omao/profile.yaml`
 
 One per project, created by `oma setup`. All hooks, skills, and validation tools treat this file as **single source of truth**.

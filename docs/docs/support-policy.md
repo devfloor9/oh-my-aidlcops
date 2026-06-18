@@ -1,9 +1,12 @@
 ---
+created: 2026-04-30
 id: support-policy
 title: Support Policy (Tech Preview)
 sidebar_position: 50
+last_update:
+  date: 2026-06-04
+reading_time: 4
 ---
-
 # Support Policy — Tech Preview
 
 OMA `v0.4.0-preview.1` is a **Tech Preview** release. It does not provide production SLA. Support scope is confirmed by the criteria below.

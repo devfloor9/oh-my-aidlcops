@@ -1,9 +1,12 @@
 ---
+created: 2026-06-16
 id: knowledge-wiki
 title: Knowledge Wiki
 sidebar_position: 6
+last_update:
+  date: 2026-06-16
+reading_time: 16
 ---
-
 # Knowledge Wiki — the retrieval layer that grounds the ontology
 
 :::info Status — design proposal, not yet shipped

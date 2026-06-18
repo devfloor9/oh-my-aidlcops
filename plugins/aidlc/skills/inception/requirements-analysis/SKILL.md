@@ -1,12 +1,15 @@
 ---
+created: 2026-04-22
 name: requirements-analysis
 description: "Adaptive-depth requirements analysis for AIDLC Inception. Simple features produce a 1-paragraph brief; complex features produce structured REQ-001/REQ-002 functional and non-functional requirements with acceptance criteria and traceability to user stories."
 argument-hint: "[feature slug — e.g., semantic-router, gateway-guardrails]"
 user-invocable: true
 model: claude-sonnet-4-6
 allowed-tools: "Read,Write,Edit,Grep,Glob"
+last_update:
+  date: 2026-06-03
+reading_time: 5
 ---
-
 ## 언제 사용하나요
 
 - `workspace-detection` 산출물을 바탕으로 요구사항을 정리할 때

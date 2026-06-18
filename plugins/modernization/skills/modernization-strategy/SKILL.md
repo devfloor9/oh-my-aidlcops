@@ -1,12 +1,15 @@
 ---
+created: 2026-04-22
 name: modernization-strategy
 description: "Decide the 6R modernization pattern — Rehost / Replatform / Refactor / Repurchase / Retire / Retain — using a decision tree and cost/time/risk matrix. Produces a defensible strategy-decision.md that justifies the selected pattern with quantitative evidence. Use after workload-assessment and before to-be-architecture."
 argument-hint: "[assessment-report-path, constraints (budget|deadline|risk-tolerance)]"
 user-invocable: true
 model: claude-opus-4-7
 allowed-tools: "Read,Grep,Glob,Bash,WebFetch,mcp__aws-documentation,mcp__aws-pricing"
+last_update:
+  date: 2026-05-02
+reading_time: 7
 ---
-
 ## 언제 사용하나요
 
 - `workload-assessment` 가 생성한 `assessment-report.md` 가 존재하고 6R 패턴 결정이 필요할 때

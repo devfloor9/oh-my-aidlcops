@@ -1,8 +1,11 @@
 ---
+created: 2026-05-01
 sidebar_position: 10
 title: NIST AI RMF mapping
+last_update:
+  date: 2026-06-04
+reading_time: 8
 ---
-
 # NIST AI Risk Management Framework (AI 100-1) mapping
 
 :::tip External references

@@ -1,9 +1,12 @@
 ---
+created: 2026-04-30
 id: ontology
 title: Ontology
 sidebar_position: 7
+last_update:
+  date: 2026-06-04
+reading_time: 4
 ---
-
 # Ontology — shared vocabulary
 
 OMA separates **what the system talks about** from **how the harness runs it**.

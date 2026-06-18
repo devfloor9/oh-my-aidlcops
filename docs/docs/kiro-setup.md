@@ -1,9 +1,12 @@
 ---
+created: 2026-04-22
 title: Kiro Setup
 description: Installation path for OMA in the Kiro agent harness. Covers install/kiro.sh symlink structure, kiro.meta.yaml sidecar, and state sharing with Claude Code.
 sidebar_position: 5
+last_update:
+  date: 2026-06-04
+reading_time: 17
 ---
-
 This document explains how to install and configure `oh-my-aidlcops` (OMA) in the Kiro harness. OMA supports both Claude Code and Kiro with identical skill and state foundations; both harnesses share the `.omao/` directory at the project root.
 
 ## Kiro Harness

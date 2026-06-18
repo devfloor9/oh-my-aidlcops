@@ -1,9 +1,12 @@
 ---
+created: 2026-04-30
 id: telemetry
 title: Telemetry
 sidebar_position: 51
+last_update:
+  date: 2026-06-04
+reading_time: 2
 ---
-
 # Telemetry
 
 **OMA does not collect telemetry.** No data is collected whatsoever.

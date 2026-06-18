@@ -1,4 +1,5 @@
 ---
+created: 2026-06-15
 name: predictive-scaling
 description: 과거 트래픽 패턴과 시계열 예측을 기반으로 리소스 수요를 사전 예측하고 스케일링을 권고한다. 시간대별/요일별 계절성 분석, 이벤트 기반 수요 급증 예측, 비용 대비 성능 최적 구성 제안을 수행하며 cost-governance와 연동하여 예산 범위 내 스케일링을 보장한다.
 argument-hint: "[service-name or scaling-target]"
@@ -7,8 +8,10 @@ model: claude-sonnet-4-6
 allowed-tools: "Read,Grep,Bash,mcp__cloudwatch,mcp__prometheus,mcp__eks"
 ontology:
   references: [Deployment, Budget]
+last_update:
+  date: 2026-06-15
+reading_time: 6
 ---
-
 ## When to Use
 
 - Sub-Phase 5 (Govern) 확장 — `cost-governance`와 연동하여 비용 효율적 스케일링

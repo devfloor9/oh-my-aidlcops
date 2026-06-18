@@ -1,9 +1,12 @@
 ---
+created: 2026-04-22
 title: Getting Started
 description: OMA 5-minute Quickstart. From marketplace installation through first /oma:autopilot execution to checkpoint approval—the entire flow in the shortest path.
 sidebar_position: 2
+last_update:
+  date: 2026-06-04
+reading_time: 16
 ---
-
 This document is a 5-minute Quickstart for users new to `oh-my-aidlcops` (OMA). We describe the Claude Code environment, though Kiro follows the same flow (invoking skills directly via `.kiro/skills/` symlinks rather than slash commands). See [Kiro Setup](./kiro-setup.md) for Kiro-specific steps.
 
 ## Prerequisites

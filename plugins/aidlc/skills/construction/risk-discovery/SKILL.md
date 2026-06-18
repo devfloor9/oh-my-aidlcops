@@ -1,4 +1,5 @@
 ---
+created: 2026-04-22
 name: risk-discovery
 description: Construction 단계 실행 직전, Inception 아티팩트와 설계 문서를 교차 분석하여 12개 카테고리 기반 위험 체크포인트를 탐지한다. 비즈니스 연속성·보안·외부 통합·데이터 일관성·비용·성능·규제·가용성·장애 전파 반경·운영 복잡도·의존성 취약점·롤백 가능성을 각각 PASS/WARN/BLOCK으로 판정하고 BLOCK 항목은 다음 phase 진입을 차단한다.
 argument-hint: "[slug or design.md path]"
@@ -8,8 +9,10 @@ allowed-tools: "Read,Grep,Bash,mcp__aws-documentation,mcp__well-architected-secu
 ontology:
   produces: [Risk]
   consumes: [Spec, ADR]
+last_update:
+  date: 2026-05-02
+reading_time: 15
 ---
-
 ## 언제 사용하나요
 
 다음 상황에서 본 skill을 실행합니다.

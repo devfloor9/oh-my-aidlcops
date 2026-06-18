@@ -1,3 +1,9 @@
+---
+created: 2026-04-30
+last_update:
+  date: 2026-05-02
+reading_time: 9
+---
 # OMA Ontology
 
 OMA (`oh-my-aidlcops`) separates **what the system talks about** from **how the

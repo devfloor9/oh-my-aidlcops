@@ -1,12 +1,15 @@
 ---
+created: 2026-04-22
 name: component-design
 description: Inception 아티팩트(requirements, user-stories, workflow-plan)를 입력으로 받아 agentic 시스템의 컴포넌트 경계·인터페이스 계약·데이터 모델을 설계하고 `.omao/plans/construction/design.md`를 생성한다. Agent·Tool·Memory·Gateway 경계를 명확히 나누고 후속 code-generation·test-strategy skill의 단일 진실원 역할을 한다.
 argument-hint: "[feature or unit name]"
 user-invocable: true
 model: claude-opus-4-7
 allowed-tools: "Read,Grep,Glob,Bash"
+last_update:
+  date: 2026-05-02
+reading_time: 8
 ---
-
 ## 언제 사용하나요
 
 다음 상황에서 본 skill을 실행합니다.

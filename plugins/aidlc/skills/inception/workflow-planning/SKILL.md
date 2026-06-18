@@ -1,12 +1,15 @@
 ---
+created: 2026-04-22
 name: workflow-planning
 description: "Strategic workflow planning for AIDLC Phase 1 close-out. Chooses sequential / parallel-units / iterative execution mode via a decision tree, maps stories to units, and defines checkpoint gates. Produces workflow-plan.md as the hand-off artifact to the aidlc plugin construction phase."
 argument-hint: "[feature slug — same slug used in requirements-analysis and user-stories]"
 user-invocable: true
 model: claude-opus-4-7
 allowed-tools: "Read,Write,Edit,Grep,Glob"
+last_update:
+  date: 2026-05-02
+reading_time: 6
 ---
-
 ## 언제 사용하나요
 
 - 요구사항과 스토리가 확정되어 **실행 모드** 를 결정해야 할 때

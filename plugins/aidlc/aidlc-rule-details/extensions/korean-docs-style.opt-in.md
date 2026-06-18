@@ -1,3 +1,9 @@
+---
+created: 2026-04-22
+last_update:
+  date: 2026-05-01
+reading_time: 4
+---
 # PRIORITY: This extension activates MANDATORY checks for Korean technical documentation style
 
 이 확장은 AIDLC Inception 산출물(`requirements.md`, `user-stories.md`,

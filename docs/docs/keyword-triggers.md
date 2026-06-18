@@ -1,9 +1,12 @@
 ---
+created: 2026-04-22
 title: Keyword Triggers
 description: Hook system that detects keywords in user natural language input and auto-suggests appropriate /oma:* commands. Mapping tables, operation mechanics, and custom trigger addition.
 sidebar_position: 7
+last_update:
+  date: 2026-06-04
+reading_time: 13
 ---
-
 This document explains OMA's **Keyword Trigger system**. It enables users to invoke appropriate Tier-0 workflows via natural language input without memorizing `/oma:*` commands directly.
 
 ## Overview

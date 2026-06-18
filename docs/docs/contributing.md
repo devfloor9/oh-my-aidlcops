@@ -1,8 +1,11 @@
 ---
+created: 2026-05-01
 sidebar_position: 55
 title: Contributing
+last_update:
+  date: 2026-05-01
+reading_time: 16
 ---
-
 # Contributing guide
 
 This project lives under `aws-samples/` and welcomes external

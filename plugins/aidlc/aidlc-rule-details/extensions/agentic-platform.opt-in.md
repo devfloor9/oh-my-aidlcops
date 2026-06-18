@@ -1,3 +1,9 @@
+---
+created: 2026-04-22
+last_update:
+  date: 2026-05-01
+reading_time: 5
+---
 # PRIORITY: This extension activates MANDATORY checks for Agentic AI Platform domain
 
 When the AIDLC Inception workflow runs inside an Agentic AI / LLM serving project,

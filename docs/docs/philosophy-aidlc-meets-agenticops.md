@@ -1,9 +1,12 @@
 ---
+created: 2026-04-22
 title: Philosophy — AIDLC Meets AgenticOps
 description: OMA's design premise. Explains why AIDLC becomes complete only when operations is automated by agents, and the feedback loop that the AgenticOps layer provides.
 sidebar_position: 3
+last_update:
+  date: 2026-06-04
+reading_time: 22
 ---
-
 This document synthesizes the design premise of `oh-my-aidlcops` (OMA). It explains why OMA combines an **AgenticOps** layer with the existing AIDLC framework, why this combination is inevitable, and what this integration actually automates.
 
 ## OMA = the methodology's execution layer (reliability dual-axis)

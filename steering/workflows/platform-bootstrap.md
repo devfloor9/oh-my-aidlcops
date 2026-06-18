@@ -1,8 +1,11 @@
 ---
+created: 2026-04-22
 name: platform-bootstrap
 description: Agentic AI Platform 스택(EKS, Karpenter, GPU Operator, vLLM, kgateway, Langfuse)을 5-checkpoint 워크플로우로 EKS에 부트스트랩한다. 리전·쿼터·IAM 점검부터 샘플 추론·trace 검증까지 포함한다.
+last_update:
+  date: 2026-05-01
+reading_time: 11
 ---
-
 # Platform Bootstrap Workflow
 
 > **Part of:** [OMA Hub](../oma-hub.md)

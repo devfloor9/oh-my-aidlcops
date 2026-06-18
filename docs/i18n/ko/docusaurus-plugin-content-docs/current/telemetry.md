@@ -1,9 +1,12 @@
 ---
+created: 2026-04-30
 id: telemetry
 title: Telemetry
 sidebar_position: 51
+last_update:
+  date: 2026-06-04
+reading_time: 1
 ---
-
 # Telemetry
 
 **OMA 는 telemetry 를 수집하지 않습니다.** 수집되는 데이터가 전혀 없습니다.

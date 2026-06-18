@@ -1,12 +1,15 @@
 ---
+created: 2026-04-22
 name: ai-infra-bootstrap
 description: EKS 클러스터에 Agentic AI Platform 스택(Karpenter, GPU Operator, vLLM, kgateway, Langfuse)을 5-checkpoint로 부트스트랩하고 샘플 추론·trace 검증까지 완료한다.
 plugin: ai-infra
 tier_0_command: /oma:platform-bootstrap
 difficulty: advanced
 estimated_duration: 60 minutes
+last_update:
+  date: 2026-05-02
+reading_time: 15
 ---
-
 # Agentic Platform Bootstrap 시나리오
 
 ## 목적

@@ -1,8 +1,11 @@
 ---
+created: 2026-05-01
 sidebar_position: 50
 title: Rollback guide
+last_update:
+  date: 2026-06-16
+reading_time: 7
 ---
-
 # Rollback guide
 
 Each OMA release is designed so rolling back is mechanically simple —

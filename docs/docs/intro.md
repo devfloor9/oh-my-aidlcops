@@ -1,10 +1,13 @@
 ---
+created: 2026-04-22
 title: oh-my-aidlcops
 description: A plugin marketplace that automates the entire AIDLC lifecycle with agent-driven operations. A drop-in extension set for platform engineers and Claude Code and Kiro users.
 sidebar_position: 1
 slug: /intro
+last_update:
+  date: 2026-06-04
+reading_time: 17
 ---
-
 `oh-my-aidlcops` (OMA) is a **Claude Code · Kiro plugin marketplace** that turns the two reliability axes of the [AIDLC methodology](https://devfloor9.github.io/engineering-playbook/docs/aidlc/methodology) — **Ontology Engineering** (correctness) and **Harness Engineering** (safety) — into installable plugins on AWS. AWS's official AIDLC Workflows serve as the process spine, and AgenticOps closes the feedback loop back into the ontology. OMA is a sister project of [oh-my-claudecode](https://github.com/Yeachan-Heo/oh-my-claudecode) (OMC), specializing its orchestration philosophy in making the AIDLC loop reliable enough to run with agents.
 
 ## One-Paragraph Summary

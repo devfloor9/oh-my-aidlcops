@@ -1,12 +1,15 @@
 ---
+created: 2026-04-22
 name: agentic-eks-bootstrap
 description: "Bootstrap an AWS EKS cluster optimized for Agentic AI workloads — Karpenter v1.2+ GPU node pools, EKS Auto Mode, Kubernetes 1.32+ with DRA 1.35 GA, VPC CNI, GPU Operator, and baseline observability. Use when starting a new EKS cluster that will host vLLM, Inference Gateway, Langfuse, or Kagent."
 argument-hint: "[cluster-name, region, expected GPU workload profile]"
 user-invocable: true
 model: claude-sonnet-4-6
 allowed-tools: "Read,Write,Edit,Bash,Grep,Glob,mcp__eks,mcp__aws-documentation,mcp__aws-iac,mcp__aws-pricing,mcp__well-architected-security"
+last_update:
+  date: 2026-05-01
+reading_time: 5
 ---
-
 ## When to Use
 
 - 신규 Agentic AI 플랫폼을 EKS 위에 구축하기 시작할 때

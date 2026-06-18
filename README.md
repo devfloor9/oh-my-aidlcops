@@ -1,3 +1,9 @@
+---
+created: 2026-04-22
+last_update:
+  date: 2026-06-16
+reading_time: 34
+---
 # sample-oh-my-aidlcops
 
 **Make AIDLC reliable.** OMA is a Claude Code · Kiro plugin marketplace that turns

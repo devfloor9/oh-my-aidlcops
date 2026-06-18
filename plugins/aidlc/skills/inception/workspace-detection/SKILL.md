@@ -1,12 +1,15 @@
 ---
+created: 2026-04-22
 name: workspace-detection
 description: "Detect whether the workspace is greenfield (new project) or brownfield (existing codebase). For brownfield, trigger reverse-engineering to recover implicit requirements. Produces a workspace-report.md with detected stack, entry points, and recommended inception path."
 argument-hint: "[target directory — defaults to cwd]"
 user-invocable: true
 model: claude-sonnet-4-6
 allowed-tools: "Read,Grep,Glob,Bash"
+last_update:
+  date: 2026-05-02
+reading_time: 5
 ---
-
 ## 언제 사용하나요
 
 - AIDLC Inception 을 **시작하는 첫 단계**로서 워크스페이스 상태를 판별할 때

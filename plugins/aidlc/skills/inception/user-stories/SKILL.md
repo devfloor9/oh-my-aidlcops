@@ -1,12 +1,15 @@
 ---
+created: 2026-04-22
 name: user-stories
 description: "Conditionally generate user stories in As-a/I-want/So-that format only when changes are user-facing. Skips story generation for pure infrastructure or internal refactor work. Produces stories with acceptance criteria linked back to REQ-IDs."
 argument-hint: "[feature slug — same slug used in requirements-analysis]"
 user-invocable: true
 model: claude-sonnet-4-6
 allowed-tools: "Read,Write,Edit,Grep,Glob"
+last_update:
+  date: 2026-05-02
+reading_time: 5
 ---
-
 ## 언제 사용하나요
 
 - `requirements-analysis` 산출물이 사용자 대면 기능을 포함할 때

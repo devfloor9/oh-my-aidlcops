@@ -1,3 +1,9 @@
+---
+created: 2026-06-15
+last_update:
+  date: 2026-06-15
+reading_time: 10
+---
 # OMA Permission Templates
 
 Environment-scoped deny templates that constrain the tools and resources OMA

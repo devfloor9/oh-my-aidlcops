@@ -1,12 +1,15 @@
 ---
+created: 2026-04-22
 name: langfuse-observability
 description: "Self-host Langfuse v3.x on EKS (Web, API, Worker) with PostgreSQL, ClickHouse, Redis, and S3 backends. Wire an OpenTelemetry Collector pipeline that receives traces from vLLM, Bifrost/LiteLLM, and LangChain agents so token cost, latency, and quality scores are tracked end-to-end."
 argument-hint: "[expected trace volume, multi-tenant requirement]"
 user-invocable: true
 model: claude-sonnet-4-6
 allowed-tools: "Read,Write,Edit,Bash,Grep,Glob,mcp__eks,mcp__aws-documentation,mcp__cloudwatch,mcp__prometheus"
+last_update:
+  date: 2026-06-04
+reading_time: 6
 ---
-
 > **Optional.** This is one observability backend within the `ai-infra` platform plugin. OMA's core (ontology + harness DSL) needs no observability backend — the default profile mode is `none`. Use this skill only if you have opted into Langfuse (`observability.mode: langfuse-self-hosted`); `opentelemetry-only` or any OTLP-compatible store are equally valid alternatives.
 
 ## When to Use

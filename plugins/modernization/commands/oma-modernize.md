@@ -1,9 +1,12 @@
 ---
+created: 2026-04-22
 name: oma:modernize
 description: "브라운필드 레거시 워크로드를 AWS 로 현대화하는 6단계 루프 입구. workload-assessment → modernization-strategy → to-be-architecture → containerization → cutover-planning 을 modernization-architect 가 오케스트레이션하며, 각 phase 경계에서 risk-discovery 와 audit-trail 을 자동 호출합니다."
 argument-hint: "[target-stack? (ecs|eks|serverless) source-type? (monolith|microservices|legacy-db)]"
+last_update:
+  date: 2026-05-02
+reading_time: 6
 ---
-
 ## 명령 동작
 
 `/oma:modernize` 를 호출하면 `modernization-architect` (opus) 가 세션을 주도합니다. 인자가 생략되면 첫 체크포인트에서 Q&A 로 수집하고, 제공되면 해당 경로로 즉시 진입합니다. 사용자는 각 체크포인트마다 승인·거절·수정을 결정합니다.

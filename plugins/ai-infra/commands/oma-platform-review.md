@@ -1,9 +1,12 @@
 ---
+created: 2026-04-22
 name: oma-platform-review
 description: "기존 Agentic AI 플랫폼 배포를 리뷰하여 GPU 사이징, 관측성 커버리지, Guardrails, 비용 이상, 보안 취약점을 점검합니다. 진단 리포트와 개선 제안을 `.omao/state/platform-review-<date>.md` 에 저장합니다."
 argument-hint: "[cluster-name] [optional: --scope=gpu|observability|guardrails|cost|security|all]"
+last_update:
+  date: 2026-05-01
+reading_time: 4
 ---
-
 ## 명령 동작
 
 `/oma:platform-review` 는 `platform-architect` (opus) 가 기존 배포를 분석하고 개선점을 제안합니다. 실제 변경은 수행하지 않으며, 변경은 사용자가 승인한 뒤 `/oma:platform-bootstrap --resume` 또는 개별 스킬로 반영합니다.

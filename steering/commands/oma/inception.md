@@ -1,6 +1,10 @@
 ---
+created: 2026-04-22
 name: oma:inception
 description: AIDLC Phase 1(Inception)만 단독 실행한다. workspace 감지, 요구사항 분석, 유저스토리 작성, workflow plan 생성까지 수행해 `.omao/plans/` 산출물을 생산한다. 구현 단계는 포함하지 않는다.
+last_update:
+  date: 2026-05-01
+reading_time: 3
 ---
 <objective>
 aidlc 플러그인 inception 스킬을 규정 순서대로 실행해 스펙(spec), 유저스토리(stories), workflow plan 3종 산출물을 생성한다. 이 산출물은 이후 `/oma:construction` 또는 `/oma:aidlc-loop`의 입력으로 재사용된다.

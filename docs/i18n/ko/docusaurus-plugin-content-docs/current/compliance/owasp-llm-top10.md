@@ -1,8 +1,11 @@
 ---
+created: 2026-05-01
 sidebar_position: 20
 title: OWASP LLM Top 10 mapping
+last_update:
+  date: 2026-06-04
+reading_time: 6
 ---
-
 # OWASP Top 10 for Large Language Model Applications — OMA mapping
 
 :::tip External references

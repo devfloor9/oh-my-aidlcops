@@ -1,9 +1,12 @@
 ---
+created: 2026-04-22
 name: oma-platform-bootstrap
 description: "Agentic AI 플랫폼을 EKS 위에 5-체크포인트(Gather Context → Pre-flight → Plan → Execute → Validate) 로 부트스트랩합니다. 클러스터 생성, GPU NodePool, vLLM, Inference Gateway, Langfuse, Guardrails 를 순서대로 배포합니다."
 argument-hint: "[cluster-name] [region] [model] [optional: --dry-run]"
+last_update:
+  date: 2026-05-01
+reading_time: 4
 ---
-
 ## 명령 동작
 
 `/oma:platform-bootstrap` 를 호출하면 `platform-architect` (opus) 가 세션을 주도하고, 각 단계마다 전문 에이전트에게 위임합니다. 사용자는 체크포인트마다 승인/거절만 합니다.

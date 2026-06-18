@@ -1,3 +1,9 @@
+---
+created: 2026-04-30
+last_update:
+  date: 2026-04-30
+reading_time: 8
+---
 # Ontology + Harness Engineering Mandate
 
 <priority>TOP_LEVEL</priority>

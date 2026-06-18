@@ -1,9 +1,12 @@
 ---
+created: 2026-06-02
 id: ontology-engineering
 title: Ontology Engineering
 sidebar_position: 4
+last_update:
+  date: 2026-06-04
+reading_time: 13
 ---
-
 # Ontology Engineering — the correctness axis
 
 > "Prompt engineering is ontology engineering."

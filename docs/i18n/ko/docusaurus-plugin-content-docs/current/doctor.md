@@ -1,9 +1,12 @@
 ---
+created: 2026-04-30
 id: doctor
 title: Doctor (oma doctor)
 sidebar_position: 10
+last_update:
+  date: 2026-06-04
+reading_time: 3
 ---
-
 # Doctor — `oma doctor`
 
 12 개의 환경 probe 를 실행해 설치와 런타임 환경이 AIDLC / AgenticOps 작업을

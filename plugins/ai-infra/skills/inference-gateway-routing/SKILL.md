@@ -1,12 +1,15 @@
 ---
+created: 2026-04-22
 name: inference-gateway-routing
 description: "Configure kgateway v2.0+ as L1 and Bifrost v1.x or LiteLLM v1.60+ as L2 for a 2-Tier Inference Gateway on EKS. Apply Cascade Routing (Haiku→Sonnet→Opus fallback), Semantic Router (intent-based model pick), and HTTPRoute with OTel trace propagation to Langfuse."
 argument-hint: "[routing pattern, providers, target cost/SLO]"
 user-invocable: true
 model: claude-sonnet-4-6
 allowed-tools: "Read,Write,Edit,Bash,Grep,Glob,mcp__eks,mcp__aws-documentation,mcp__prometheus"
+last_update:
+  date: 2026-05-01
+reading_time: 4
 ---
-
 ## When to Use
 
 - vLLM + 외부 LLM(Bedrock/OpenAI/Anthropic) 을 단일 엔드포인트로 통합할 때

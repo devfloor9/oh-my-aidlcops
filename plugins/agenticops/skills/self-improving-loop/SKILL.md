@@ -1,4 +1,5 @@
 ---
+created: 2026-04-22
 name: self-improving-loop
 description: Langfuse production trace를 관찰하고 품질 regression·비용 이상·실패 패턴을 자동 분석한 뒤 prompt·skill 수정안을 PR draft 형태로 제안한다. Observe → Analyze → Propose → PR 4단계 루프를 실행하며 self-improving-agent-loop ADR의 자동화 경계(Rollout/Score/Filter까지만 자동, Train/Deploy는 사람 승인)를 강제한다.
 argument-hint: "[which agent/skill to analyze?]"
@@ -8,8 +9,10 @@ allowed-tools: "Read,Grep,Bash,mcp__cloudwatch,mcp__prometheus,mcp__langfuse__qu
 ontology:
   consumes: [Skill, Agent]
   references: [Deployment]
+last_update:
+  date: 2026-06-03
+reading_time: 10
 ---
-
 ## When to Use
 
 다음 상황에서 본 skill을 실행합니다.
