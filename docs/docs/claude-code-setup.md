@@ -1,9 +1,12 @@
 ---
+created: 2026-04-22
 title: Claude Code Setup
 description: Claude Code 환경에서 OMA를 설치하는 두 경로(네이티브 마켓플레이스·수동)와 settings.json MCP 병합·훅 등록 세부 동작, 일반적인 트러블슈팅을 다룹니다.
 sidebar_position: 4
+last_update:
+  date: 2026-06-04
+reading_time: 15
 ---
-
 본 문서는 Claude Code CLI 환경에서 `oh-my-aidlcops`(OMA)를 설치·구성하는 두 경로를 설명합니다. 네이티브 마켓플레이스 경로가 기본이며, 수동 설치는 오프라인 환경·엔터프라이즈 정책 등으로 네이티브 경로를 사용할 수 없을 때 이용합니다.
 
 ## 사전 요구사항

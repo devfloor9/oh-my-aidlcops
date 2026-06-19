@@ -1,6 +1,10 @@
 ---
+created: 2026-04-22
 name: oma:agenticops
 description: Operations 위상의 자동화 모드를 활성화한다. continuous-eval, incident-response, cost-governance 에이전트를 동시에 기동해 운영 중인 워크로드의 품질·안정성·비용을 지속 관리한다.
+last_update:
+  date: 2026-04-22
+reading_time: 3
 ---
 <objective>
 배포 완료된 AIDLC 워크로드에 대해 agenticops 플러그인의 3개 에이전트(continuous-eval, incident-response, cost-governance)를 동시에 기동해 운영 자동화 모드를 유지한다. 이 모드는 명시적으로 `/oma:cancel`이 호출될 때까지 지속된다.

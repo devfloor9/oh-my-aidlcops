@@ -1,9 +1,12 @@
 ---
+created: 2026-04-22
 title: Philosophy — AIDLC meets AgenticOps
 description: OMA의 설계 명제. AIDLC가 운영 단계까지 에이전트 자동화될 때 비로소 완결되는 이유와 AgenticOps 레이어가 제공하는 피드백 루프를 기술합니다.
 sidebar_position: 3
+last_update:
+  date: 2026-06-04
+reading_time: 22
 ---
-
 본 문서는 `oh-my-aidlcops`(OMA)의 설계 명제를 정리합니다. OMA가 기존 AIDLC 프레임워크에 **AgenticOps** 레이어를 결합한 이유, 이 조합이 왜 필연인지, 그리고 이 통합이 실제로 무엇을 자동화하는지를 설명합니다.
 
 ## 문제 정의 — AIDLC의 미완결 구간

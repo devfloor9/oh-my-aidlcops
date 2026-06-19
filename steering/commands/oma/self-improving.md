@@ -1,6 +1,10 @@
 ---
+created: 2026-04-22
 name: oma:self-improving
 description: Langfuse trace와 운영 시그널을 입력으로 받아 프롬프트·스킬 개선 PR을 자동 생성하는 피드백 루프를 1회 또는 주기적으로 실행한다. agenticops의 self-improving-loop 스킬을 직접 호출한다.
+last_update:
+  date: 2026-04-22
+reading_time: 3
 ---
 <objective>
 운영 중 수집된 Langfuse trace, 평가 점수, 비용 지표에서 regression candidate를 식별해 프롬프트 또는 스킬 diff를 제안하는 드래프트 PR을 생성한다. 사람이 승인하기 전까지는 어떤 변경도 실제 배포에 반영되지 않는다.

@@ -1,3 +1,9 @@
+---
+created: 2026-04-22
+last_update:
+  date: 2026-06-16
+reading_time: 24
+---
 # oh-my-aidlcops
 
 **AIDLC × AgenticOps** — AI 기반 개발 라이프사이클(AIDLC)을 에이전트 기반 운영 자동화로 완성하는 플러그인 마켓플레이스입니다.

@@ -1,3 +1,9 @@
+---
+created: 2026-04-22
+last_update:
+  date: 2026-04-22
+reading_time: 6
+---
 # Audit Log — <session-id>
 
 Session initialized: YYYY-MM-DDTHH:MM:SSZ

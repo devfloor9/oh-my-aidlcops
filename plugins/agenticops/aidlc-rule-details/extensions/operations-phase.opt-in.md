@@ -1,3 +1,9 @@
+---
+created: 2026-04-22
+last_update:
+  date: 2026-06-15
+reading_time: 19
+---
 # Operations Phase — Opt-In
 
 **Extension**: AIDLC Operations Phase (agenticops)

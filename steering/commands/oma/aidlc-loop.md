@@ -1,6 +1,10 @@
 ---
+created: 2026-04-22
 name: oma:aidlc-loop
 description: 단일 기능에 대해 AIDLC(Inception→Construction)를 1회 순회한다. 유저스토리 1개, GitHub 이슈 1개 범위의 개발 작업을 스펙 합의, 설계, 구현, 테스트까지 일관된 규약으로 처리하도록 설계됐다.
+last_update:
+  date: 2026-04-22
+reading_time: 3
 ---
 <objective>
 하나의 기능 요구사항에 대해 AIDLC Phase 1(Inception)과 Phase 2(Construction)를 순차 실행해 스펙, 설계, 코드, 테스트, PR을 한 번에 산출한다. Operations 위상은 포함하지 않으며, 기존 운영 파이프라인에 통합되는 기능 단위 개발에 사용한다.

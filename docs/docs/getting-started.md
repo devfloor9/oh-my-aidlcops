@@ -1,9 +1,12 @@
 ---
+created: 2026-04-22
 title: Getting Started
 description: OMA 5분 Quickstart. 마켓플레이스 설치부터 첫 번째 /oma:autopilot 실행과 체크포인트 승인까지 전체 흐름을 최단 경로로 설명합니다.
 sidebar_position: 2
+last_update:
+  date: 2026-06-04
+reading_time: 16
 ---
-
 본 문서는 `oh-my-aidlcops`(OMA)를 처음 사용하는 사용자를 위한 5분 Quickstart입니다. Claude Code 환경을 전제로 설명하지만, Kiro 환경도 흐름은 동일합니다(커맨드 대신 `.kiro/skills/` 심링크를 통해 호출). Kiro 전용 절차는 [Kiro Setup](./kiro-setup.md)을 참조합니다.
 
 ## 사전 요구사항

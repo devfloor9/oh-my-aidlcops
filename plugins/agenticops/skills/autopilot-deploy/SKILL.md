@@ -1,4 +1,5 @@
 ---
+created: 2026-04-22
 name: autopilot-deploy
 description: Agent 또는 skill의 프로덕션 배포를 canary 1% → 10% → 50% → 100% 4단계로 자동 진행한다. 각 단계는 continuous-eval 통과와 SLO 준수를 gate로 하며 circuit breaker가 SLO 위반을 감지하면 즉시 이전 단계로 자동 롤백한다. 100% 승격은 사람 승인이 필수다.
 argument-hint: "[deployment-target, e.g. rag-qa-agent:v2.3.1]"
@@ -6,8 +7,10 @@ user-invocable: true
 model: claude-sonnet-4-6
 allowed-tools: "Read,Grep,Bash,mcp__cloudwatch,mcp__prometheus"
 license: Apache-2.0
+last_update:
+  date: 2026-04-30
+reading_time: 8
 ---
-
 ## When to Use
 
 - 새로운 agent 버전 또는 skill 수정이 `continuous-eval` golden dataset를 통과했고 프로덕션 반영이 필요할 때

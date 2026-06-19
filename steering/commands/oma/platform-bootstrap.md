@@ -1,6 +1,10 @@
 ---
+created: 2026-04-22
 name: oma:platform-bootstrap
 description: EKS 위에 Agentic AI Platform 스택(vLLM, Inference Gateway, Langfuse, Kagent)을 5-checkpoint 워크플로우로 구축한다. 리전·쿼터·GPU 가용성 확인부터 헬스체크·샘플 추론 검증까지 전 과정을 포함한다.
+last_update:
+  date: 2026-05-01
+reading_time: 3
 ---
 <objective>
 Agentic AI Platform의 기반 인프라(EKS 클러스터, Karpenter, NVIDIA GPU Operator, vLLM 서빙, kgateway 기반 Inference Gateway, Langfuse 관측성)를 순서 보장된 5-checkpoint 방식으로 부트스트랩한다. 각 단계는 사람이 승인한 다음 다음으로 진행된다.

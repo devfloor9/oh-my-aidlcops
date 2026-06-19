@@ -1,3 +1,9 @@
+---
+created: 2026-04-22
+last_update:
+  date: 2026-06-16
+reading_time: 34
+---
 # oh-my-aidlcops
 
 **AIDLC × AgenticOps** — a plugin marketplace that automates the full AI-Driven

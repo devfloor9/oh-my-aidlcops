@@ -1,0 +1,57 @@
+id: adr-0002-hermes-style-harness-composer
+status: proposed
+title: Adopt a Hermes-style harness composer to make Harness Engineering an easy button
+context: >-
+  OMA promises a one-install easy button for the AIDLC reliability dual-axis, but
+  the Harness Engineering side does not yet deliver on it. To constrain how an
+  agent executes, an author must hand-write a <plugin>.oma.yaml (DSL v2) that
+  declares policies referencing separately hand-authored OPA/Rego files
+  (rego_ref), plus telemetry and workflow DAG blocks, then run oma compile and
+  keep three generated files in sync. The ai-infra plugin shows the cost: a
+  require-approval-for-prod policy means writing policies/examples/*.rego by hand
+  and wiring severity/phase/rego_ref correctly. This is exactly the kind of
+  schema-and-policy hand-rolling the README says users should not have to do, and
+  it is the practical reason Harness Engineering carries a partial/roadmap status
+  while Ontology Engineering (driven by oma validate) feels complete. Hermes Agent
+  (hermes-agent.org) demonstrates a usable interaction model for this problem:
+  state intent in natural language, and the agent generates a portable artifact
+  (SKILL.md), remembers project conventions in persistent memory, and runs from a
+  single command. The opportunity is to borrow that interaction concept — not the
+  Hermes runtime — and apply it to harness authoring inside OMA.
+decision: >-
+  Build a Hermes-style harness composer as a native OMA component, borrowing only
+  the interaction concepts (intent-to-artifact generation, remembered conventions,
+  one-command UX) and taking on no dependency on the Hermes runtime, its
+  ~/.hermes store, or its autonomous cron/execution model. Scope: (1) Ship a
+  harness-composer skill/command in the OMA surface that takes a natural-language
+  safety intent (e.g. "block EKS writes, cap spend at $50/day, require approval
+  before prod") and emits the corresponding DSL v2 blocks — policies with
+  generated Rego, telemetry, and workflow stanzas — into the target
+  <plugin>.oma.yaml. (2) Generated output is never trusted: it is written through
+  oma compile and must pass oma compile --strict-enterprise, so the composer
+  lowers authoring effort without weakening the safety guarantee the harness
+  exists to provide. (3) Remember project harness conventions (approval chains,
+  budget patterns, default severities) in OMA's existing local state under
+  .omao/, reusing them across plugins instead of standing up a separate memory
+  store. (4) The composer assists authoring only; it does not execute workflows,
+  approve checkpoints, or bypass --strict-enterprise gating. Hermes itself is not
+  installed or invoked; this ADR explicitly rejects adopting the Hermes runtime as
+  a dependency (superseding the heavier integration considered earlier in this
+  cycle).
+consequences: >-
+  Positive: Harness Engineering moves from hand-rolled DSL+Rego toward the
+  easy-button experience OMA promises, narrowing the gap with the
+  oma-validate-driven Ontology side; the compile+strict-enterprise gate keeps the
+  safety contract intact, so ease does not cost correctness; reused .omao
+  conventions make harness setup consistent across the four plugins. Negative: a
+  new composer component and its NL-to-DSL/Rego generation logic are net-new
+  surface to build, test, and keep aligned with dsl.schema.json as the schema
+  evolves; generated Rego must be reviewed because a plausible-but-wrong policy is
+  worse than an obviously missing one, so the composer must fail loud on
+  low-confidence output rather than emit a permissive default. Neutral: this is a
+  pure authoring-time convenience with no runtime footprint and no external
+  dependency; it stays opt-in, and authors can still hand-write .oma.yaml exactly
+  as today. The Hermes project is credited as the conceptual reference in NOTICE
+  if any wording or pattern is reused, but no Hermes code or runtime is vendored.
+decided_by: platform-architect
+related_specs: []

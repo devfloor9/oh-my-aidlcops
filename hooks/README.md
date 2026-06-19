@@ -1,3 +1,9 @@
+---
+created: 2026-04-22
+last_update:
+  date: 2026-06-15
+reading_time: 7
+---
 # OMA Hooks — Tier-0 Keyword Triggers
 
 This directory contains hook scripts that enable automatic Tier-0 workflow detection in Claude Code.
